@@ -333,7 +333,7 @@ def battle(message):
     else:
         # Сообщение о поражении
         bot.send_message(message.chat.id,
-                         f"💀 GAME OVER 💀\n\nЗамок пал на волне {res['wave']}.\nПрогресс сброшен.\n"
+                         f" GAME OVER \n\nЗамок пал на волне {res['wave']}.\nПрогресс сброшен.\n"
                          f"Используй /start чтобы начать заново!",
                          parse_mode='Markdown')
 

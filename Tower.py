@@ -223,7 +223,6 @@ class BattleEngine:     # КЛАСС БИТВЫ - управляет сраже�
             if self.player.wall_hp <= 0:
                 break
 
-        # Определяем результат битвы
         won = self.player.wall_hp > 0
         reward = 0
 

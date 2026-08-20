@@ -278,7 +278,7 @@ def shop(message):
     markup.add(btn1, btn2, btn3, btn4, btn5)
 
     bot.send_message(message.chat.id,
-                     f"🏰 **Ваш замок**\n\n💰 Золото: {p.gold}\n🧱 Стена: {p.wall_hp}/{p.max_wall_hp}",
+                     f"Ваш замок\n\n Золото: {p.gold}\n Стена: {p.wall_hp}/{p.max_wall_hp}",
                      reply_markup=markup, parse_mode='Markdown')
 
 
@@ -316,7 +316,7 @@ def callback_handler(call):
 @bot.message_handler(func=lambda m: m.text == "В бой")
 def battle(message):
     p = Player(message.from_user.id)
-    bot.send_message(message.chat.id, f"⚔️ **Волна {p.wave} начинается!** ⚔️", parse_mode='Markdown')
+    bot.send_message(message.chat.id, f"⚔️ начало волны {p.wave} ⚔️", parse_mode='Markdown')
     time.sleep(1) # Небольшая задержка для атмосферы
 
     # Запускаем битву

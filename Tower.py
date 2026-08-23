@@ -3,10 +3,9 @@ import telebot
 from telebot import types
 import sqlite3
 import random
-from token import TOKEN
+from config import TOKEN
 
-API_TOKEN = TOKEN
-bot = telebot.TeleBot(API_TOKEN)
+bot = telebot.TeleBot(TOKEN)
 DB_PATH = "users.db"
 
 

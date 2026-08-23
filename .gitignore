@@ -4,3 +4,4 @@ game.db
 users.db
 token.py
 угадай число.py
+.env

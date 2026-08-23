@@ -255,12 +255,12 @@ def send_welcome(message):
 def stats(message):
     p = Player(message.from_user.id)
     text = (f" **Статистика**\n\n"
-            f"🌊 Волна: {p.wave}\n"
-            f"💰 Золото: {p.gold}\n"
-            f"🧱 Стена: {p.wall_hp}/{p.max_wall_hp}\n"
-            f"⚔️ Рыцари: {p.units['knight']}\n"
-            f"🏹 Лучники: {p.units['archer']}\n"
-            f"🔮 Маги: {p.units['mage']}")
+            f" Волна: {p.wave}\n"
+            f" Золото: {p.gold}\n"
+            f" Стена: {p.wall_hp}/{p.max_wall_hp}\n"
+            f" Рыцари: {p.units['knight']}\n"
+            f" Лучники: {p.units['archer']}\n"
+            f" Маги: {p.units['mage']}")
     bot.send_message(message.chat.id, text, parse_mode='Markdown')
 
 # Меню замка (магазин)
